@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.26.0"
+  version: "1.26.1"
 
 package:
   name: smolagents
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/smolagents/smolagents-${{ version }}.tar.gz
-  sha256: 4ec92313265f9cfbcabfc88e192b4bc4505f8475dc5f33dc872062fc567037bd
+  sha256: db2ae460b96d03a5f7aa3c941e8e71aff878c6a02c1bf6543ee444390b5058b3
 
 build:
   number: 0
